@@ -81,9 +81,9 @@
   /* ---------- Slider de máquinas ---------- */
   const IMG = "https://autovend.com.mx/themes/custom/autovend/assets/images/";
   const SLIDES = [
-    { kicker: "Máquinas de productos", title: "Alimentos, botanas y snacks", text: "Gran variedad de snacks, alimentos y botanas de las mejores marcas para satisfacer cada antojo.", img: IMG + "ourQualities/AutoVend2A.png" },
-    { kicker: "Máquinas de bebidas", title: "Bebidas frías", text: "Refrescos, agua, jugos y bebidas energéticas siempre a la temperatura ideal, disponibles 24/7.", img: IMG + "machines/AutoVend1A.png" },
-    { kicker: "Máquinas mixtas", title: "Snacks y bebidas en un solo equipo", text: "Un modelo ideal para tu oficina, corporativo o edificio de departamentos, con tecnología innovadora y fáciles opciones de pago.", img: IMG + "machines/AutoVend1A.png" }
+    { kicker: "Máquinas de productos", title: "Alimentos, botanas y snacks", text: "Gran variedad de snacks, alimentos y botanas de las mejores marcas para satisfacer cada antojo.", img: IMG + "ourQualities/AutoVend2A.png", model: "Máquina de productos", chips: ["Snacks y botanas", "Alimentos", "Pago con tarjeta y efectivo", "24/7"] },
+    { kicker: "Máquinas de bebidas", title: "Bebidas frías", text: "Refrescos, agua, jugos y bebidas energéticas siempre a la temperatura ideal, disponibles 24/7.", img: IMG + "machines/AutoVend1A.png", model: "Máquina de bebidas", chips: ["Bebidas frías", "Refrescos y agua", "Pago con tarjeta y efectivo", "24/7"] },
+    { kicker: "Máquinas mixtas", title: "Snacks y bebidas en un solo equipo", text: "Un modelo ideal para tu oficina, corporativo o edificio de departamentos, con tecnología innovadora y fáciles opciones de pago.", img: IMG + "machines/AutoVend1A.png", model: "Máquina mixta", chips: ["Snacks + bebidas", "Ideal para oficinas", "Pago de servicios", "24/7"] }
   ];
   const slider = document.querySelector("[data-slider]");
   if (slider) {
@@ -92,6 +92,8 @@
     const t = slider.querySelector("[data-slide-title]");
     const p = slider.querySelector("[data-slide-text]");
     const dots = slider.querySelector("[data-dots]");
+    const chips = slider.querySelector("[data-slide-chips]");
+    const pick = slider.querySelector("[data-pick-model]");
     let cur = 0;
     SLIDES.forEach((s, i) => {
       const b = document.createElement("button");
@@ -105,6 +107,7 @@
       img.style.opacity = 0;
       setTimeout(() => { img.src = s.img; img.alt = s.title; img.style.opacity = 1; }, 150);
       k.textContent = s.kicker; t.textContent = s.title; p.textContent = s.text;
+      chips.innerHTML = ""; s.chips.forEach((c) => { const li = document.createElement("li"); li.textContent = c; chips.appendChild(li); });
       [...dots.children].forEach((d, j) => d.setAttribute("aria-current", j === cur));
     }
     slider.querySelector("[data-prev]").addEventListener("click", () => go(cur - 1));
@@ -115,6 +118,7 @@
       if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0;
       if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1)); x0 = null;
     });
+    pick.addEventListener("click", () => { const m = document.getElementById("f-modelo"); if (m) m.value = SLIDES[cur].model; });
     document.querySelectorAll("[data-goto-slide]").forEach((a) => a.addEventListener("click", () => go(+a.dataset.gotoSlide)));
     go(0);
   }

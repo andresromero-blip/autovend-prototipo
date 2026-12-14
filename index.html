@@ -25,9 +25,8 @@
     </a>
     <nav class="main-nav" aria-label="Principal">
       <a href="#beneficios">Beneficios</a>
-      <a href="#maquinas">Modelos</a>
       <div class="dropdown">
-        <button type="button" aria-expanded="false">Máquinas expendedoras
+        <button type="button" aria-expanded="false">Modelos
           <svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1l5 5 5-5"/></svg>
         </button>
         <div class="dropdown-menu">
@@ -36,6 +35,8 @@
           <a href="#maquinas" data-goto-slide="2">Máquinas mixtas</a>
         </div>
       </div>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#cobertura">Cobertura</a>
       <a href="#faq">Preguntas</a>
     </nav>
     <a class="btn btn-light btn-sm header-cta" href="#solicita" data-track="cta_click" data-track-label="header">Solicita</a>
@@ -53,7 +54,7 @@
       <p>Máquinas de snacks y bebidas para oficinas, corporativos y edificios, con resurtido constante y pagos con tarjeta, efectivo o código.</p>
       <div class="hero-actions" style="position:relative">
         <span class="track-badge" style="left:0">1 · cta_click</span>
-        <a class="btn btn-primary" href="#solicita" data-track="cta_click" data-track-label="hero">Solicita tu máquina</a>
+        <a class="btn btn-primary" href="#beneficios" data-track="cta_click" data-track-label="hero_beneficios">Descubre los beneficios</a>
         <button class="video-link" type="button" data-open-video>
           Ver más
           <span class="play"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.5v13L14 8z"/></svg></span>
@@ -81,20 +82,171 @@
   </div>
 </section>
 
+<!-- ============ BENEFICIOS ============ -->
+<section class="section benefits" id="beneficios">
+  <div class="container">
+    <div class="section-head center">
+      <h2 class="section-title">Nuestros <span class="neon">beneficios</span></h2>
+      <p class="section-sub">Por qué tener una Bimbo Autovend en tu oficina, corporativo o edificio.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Beneficios">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="b-1" id="bt-1">Snacks y bebidas</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="b-2" id="bt-2">Pagos electrónicos</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="b-3" id="bt-3">Confianza y seguridad</button>
+    </div>
+
+    <div class="benefit-panel" role="tabpanel" id="b-1" aria-labelledby="bt-1">
+      <div>
+        <h3>Snacks y bebidas frescas</h3>
+        <p>Con la frecuencia adecuada de abastecimiento aseguramos la cantidad, variedad y frescura de cada producto. Tenemos modelos de máquinas para cada tipo de negocio.</p>
+        <ul>
+          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Calidad.png" alt="">Calidad garantizada en productos propios y de otras marcas</li>
+          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Convivencia.png" alt="">Productos de calidad las 24 horas, los 365 días</li>
+        </ul>
+      </div>
+      <div class="benefit-media"><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/ourQualities/AutoVend2A.png" alt="Máquina Autovend de snacks"></div>
+    </div>
+
+    <div class="benefit-panel" role="tabpanel" id="b-2" aria-labelledby="bt-2" hidden>
+      <div>
+        <h3>Paga como quieras</h3>
+        <p>Pagos con tarjeta de crédito o débito, efectivo y códigos electrónicos. Además, tus usuarios pueden pagar servicios como el recibo de teléfono, agua o luz.</p>
+        <ul>
+          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Costo.png" alt="">El precio más conveniente a su alcance</li>
+          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Comodidad.png" alt="">Compra sin salir de casa, oficina u otra locación</li>
+        </ul>
+      </div>
+      <div class="benefit-media"><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/machines/AutoVend1A.png" alt="Máquina Autovend con terminal de pago"></div>
+    </div>
+
+    <div class="benefit-panel" role="tabpanel" id="b-3" aria-labelledby="bt-3" hidden>
+      <div>
+        <h3>Confianza, buen funcionamiento y mantenimiento</h3>
+        <p>Resurtimiento constante, disponibilidad 24/7 y la seguridad que caracteriza a Grupo Bimbo. Siempre cerca de ti.</p>
+        <ul>
+          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Confianza.png" alt="">Aseguramos disponibilidad del servicio y productos</li>
+          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Comodidad.png" alt="">Comodidad y seguridad en cada compra</li>
+        </ul>
+      </div>
+      <div class="benefit-media"><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/ourQualities/AutoVend2A.png" alt="Máquina Autovend"></div>
+    </div>
+    <p class="next-step"><a href="#maquinas">Conoce los modelos <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ============ TIPOS DE MÁQUINAS (SLIDER) ============ -->
+<section class="section machines" id="maquinas">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Tipos de máquinas <span class="neon" style="margin-left:0">expendedoras</span></h2>
+      <p class="section-sub" style="margin-inline:auto">Elige el modelo que mejor se adapta a tu espacio y a las personas que lo usan.</p>
+    </div>
+    <div class="slider" data-slider>
+      <div class="slide-media"><img data-slide-img src="https://autovend.com.mx/themes/custom/autovend/assets/images/ourQualities/AutoVend2A.png" alt=""></div>
+      <div class="slide-copy">
+        <span class="kicker" data-slide-kicker></span>
+        <h3 data-slide-title></h3>
+        <p data-slide-text></p>
+        <ul class="chips" data-slide-chips></ul>
+        <a class="btn btn-outline" href="#solicita" data-track="cta_click" data-track-label="maquinas" data-pick-model>Me interesa este modelo</a>
+        <div class="slider-controls">
+          <button class="arrow" type="button" data-prev aria-label="Anterior"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12.5 4l-6 6 6 6"/></svg></button>
+          <div class="dots" data-dots></div>
+          <button class="arrow" type="button" data-next aria-label="Siguiente"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7.5 4l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <p class="next-step dark"><a href="#como-funciona">¿Cómo funciona? <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ============ CÓMO FUNCIONA ============ -->
+<section class="section how-section" id="como-funciona">
+  <div class="container">
+    <div class="section-head center">
+      <h2 class="section-title">Así de <span class="neon">fácil</span></h2>
+      <p class="section-sub">Tú solo nos dices dónde. Nosotros nos encargamos del resto.</p>
+    </div>
+    <ol class="how-steps">
+      <li><span class="num">1</span><h3>Nos cuentas de tu negocio</h3><p>Llenas un formulario de 1 minuto con tu ubicación y tipo de negocio.</p></li>
+      <li><span class="num">2</span><h3>Validamos tu ubicación</h3><p>Un asesor de tu Centro de Ventas te contacta y revisa el espacio.</p></li>
+      <li><span class="num">3</span><h3>Instalamos tu máquina</h3><p>La llevamos, la conectamos y la llenamos de producto.</p></li>
+      <li><span class="num">4</span><h3>Nosotros la mantenemos</h3><p>Resurtido constante y mantenimiento a cargo de Autovend.</p></li>
+    </ol>
+    <p class="proto-note" style="text-align:center">Pasos y alcance del servicio por validar con Autovend</p>
+    <p class="next-step dark"><a href="#cobertura">Revisa si llegamos a tu ciudad <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ============ COBERTURA ============ -->
+<section class="coverage" id="cobertura" aria-labelledby="cov-title">
+  <iframe class="map" title="Mapa de cobertura en México" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-118.6%2C13.8%2C-85.6%2C33.2&amp;layer=mapnik"></iframe>
+  <div class="map-shade"></div>
+  <div class="container">
+    <form class="coverage-card" id="coverage-form">
+      <h2 id="cov-title">¿Llegamos a tu ciudad?</h2>
+      <p>Consulta si tenemos cobertura en tu zona.</p>
+      <div class="field" style="margin-bottom:14px">
+        <label for="c-estado">Ciudad y Estado</label>
+        <select id="c-estado" data-states><option value="">Selecciona tu estado</option></select>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Consultar cobertura</button>
+      <div class="coverage-result" role="status" aria-live="polite"></div>
+      <p class="proto-note">La lista de ciudades debe venir de Autovend</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section-head center">
+      <h2 class="section-title">Preguntas <span class="neon">frecuentes</span></h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Categorías de preguntas">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="q-1">Requisitos</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="q-2">Instalación</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="q-3">Operación</button>
+    </div>
+
+    <div class="faq-list" role="tabpanel" id="q-1">
+      <details class="faq-item" open><summary>¿Qué necesita mi negocio?</summary><p>Un espacio techado, un contacto eléctrico cercano y un flujo constante de personas. Un asesor valida tu ubicación antes de instalar.</p></details>
+      <details class="faq-item"><summary>¿Cuánto espacio requiere?</summary><p>Aproximadamente 1 m de frente por 1 m de fondo, más espacio libre para abrir la puerta al resurtir.</p></details>
+      <details class="faq-item"><summary>¿Tiene costo para mi negocio?</summary><p>Respuesta corta y directa, por validar con Autovend.</p></details>
+    </div>
+    <div class="faq-list" role="tabpanel" id="q-2" hidden>
+      <details class="faq-item" open><summary>¿Cuánto tarda la instalación?</summary><p>Una vez validada tu ubicación, el Centro de Ventas agenda la instalación. Tiempo exacto por validar con Autovend.</p></details>
+      <details class="faq-item"><summary>¿Quién instala la máquina?</summary><p>Personal de Autovend se encarga del traslado, instalación y conexión.</p></details>
+      <details class="faq-item"><summary>¿Necesito hacer adecuaciones?</summary><p>En la mayoría de los casos no. El asesor te dirá si se requiere algo especial en tu espacio.</p></details>
+    </div>
+    <div class="faq-list" role="tabpanel" id="q-3" hidden>
+      <details class="faq-item" open><summary>¿Cada cuánto se resurte?</summary><p>Con la frecuencia adecuada para tu consumo, para asegurar cantidad, variedad y frescura.</p></details>
+      <details class="faq-item"><summary>¿Qué métodos de pago acepta?</summary><p>Tarjeta de crédito o débito, efectivo y códigos electrónicos.</p></details>
+      <details class="faq-item"><summary>¿Qué pasa si la máquina falla?</summary><p>Autovend se encarga del mantenimiento. Puedes reportarlo por WhatsApp o en Contáctanos.</p></details>
+    </div>
+    <p class="proto-note" style="text-align:center">Respuestas por validar con Autovend · marcadas con datos estructurados de FAQ</p>
+    <div class="more"><a class="btn btn-outline" href="https://contacto.bimbo.com.mx/" target="_blank" rel="noopener">Ver todas</a></div>
+  </div>
+</section>
+
+
 <!-- ============ SOLICITUD · FORMULARIO EMBEBIDO ============ -->
 <section class="section request" id="solicita">
   <div class="container">
     <div>
-      <h2>Solicita tu máquina <span class="neon">expendedora</span></h2>
+      <h2>¿Listo para obtener la <span class="neon">tuya</span>?</h2>
       <p class="lead">Déjanos tus datos aquí mismo, sin salir del sitio. Un asesor de tu Centro de Ventas te contacta.</p>
       <div class="how">
-        <h3>Cómo funciona</h3>
-        <ol class="steps">
-          <li><span class="num">1</span>Llenas el formulario en 1 minuto</li>
-          <li><span class="num">2</span>Te contactamos y validamos tu ubicación</li>
-          <li><span class="num">3</span>Instalamos tu máquina</li>
-        </ol>
+        <h3>Lo que obtienes</h3>
+        <ul class="recap">
+          <li>Snacks y bebidas frescas de las mejores marcas</li>
+          <li>Pagos con tarjeta, efectivo y códigos electrónicos</li>
+          <li>Resurtido constante y mantenimiento incluido</li>
+          <li>Disponibilidad 24/7 para tu gente</li>
+        </ul>
       </div>
+      <img class="request-img" src="https://autovend.com.mx/themes/custom/autovend/assets/images/machines/AutoVend1A.png" alt="Máquina expendedora Bimbo Autovend">
     </div>
 
     <form class="card-form" id="lead-form" novalidate style="position:relative">
@@ -121,6 +273,15 @@
             <option value="">Selecciona</option>
           </select>
           <span class="error">Selecciona tu estado.</span>
+        </div>
+        <div class="field full">
+          <label for="f-modelo">Modelo de interés</label>
+          <select id="f-modelo" name="modelo">
+            <option value="">Aún no lo sé</option>
+            <option>Máquina de productos</option>
+            <option>Máquina de bebidas</option>
+            <option>Máquina mixta</option>
+          </select>
         </div>
         <div class="field">
           <label for="f-negocio">Tipo de negocio</label>
@@ -158,145 +319,6 @@
   </div>
 </section>
 
-<!-- ============ BENEFICIOS ============ -->
-<section class="section benefits" id="beneficios">
-  <div class="container">
-    <div class="section-head center">
-      <h2 class="section-title">Nuestros <span class="neon">beneficios</span></h2>
-    </div>
-
-    <div class="tabs" role="tablist" aria-label="Beneficios">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="b-1" id="bt-1">Snacks y bebidas</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="b-2" id="bt-2">Pagos electrónicos</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="b-3" id="bt-3">Confianza y seguridad</button>
-    </div>
-
-    <div class="benefit-panel" role="tabpanel" id="b-1" aria-labelledby="bt-1">
-      <div>
-        <h3>Snacks y bebidas frescas</h3>
-        <p>Con la frecuencia adecuada de abastecimiento aseguramos la cantidad, variedad y frescura de cada producto. Tenemos modelos de máquinas para cada tipo de negocio.</p>
-        <ul>
-          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Calidad.png" alt="">Calidad garantizada en productos propios y de otras marcas</li>
-          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Convivencia.png" alt="">Productos de calidad las 24 horas, los 365 días</li>
-        </ul>
-        <a class="link-arrow" href="#solicita" data-track="cta_click" data-track-label="beneficios">Solicita tu máquina <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
-      </div>
-      <div class="benefit-media"><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/ourQualities/AutoVend2A.png" alt="Máquina Autovend de snacks"></div>
-    </div>
-
-    <div class="benefit-panel" role="tabpanel" id="b-2" aria-labelledby="bt-2" hidden>
-      <div>
-        <h3>Paga como quieras</h3>
-        <p>Pagos con tarjeta de crédito o débito, efectivo y códigos electrónicos. Además, tus usuarios pueden pagar servicios como el recibo de teléfono, agua o luz.</p>
-        <ul>
-          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Costo.png" alt="">El precio más conveniente a su alcance</li>
-          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Comodidad.png" alt="">Compra sin salir de casa, oficina u otra locación</li>
-        </ul>
-        <a class="link-arrow" href="#solicita" data-track="cta_click" data-track-label="beneficios">Solicita tu máquina <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
-      </div>
-      <div class="benefit-media"><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/machines/AutoVend1A.png" alt="Máquina Autovend con terminal de pago"></div>
-    </div>
-
-    <div class="benefit-panel" role="tabpanel" id="b-3" aria-labelledby="bt-3" hidden>
-      <div>
-        <h3>Confianza, buen funcionamiento y mantenimiento</h3>
-        <p>Resurtimiento constante, disponibilidad 24/7 y la seguridad que caracteriza a Grupo Bimbo. Siempre cerca de ti.</p>
-        <ul>
-          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Confianza.png" alt="">Aseguramos disponibilidad del servicio y productos</li>
-          <li><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/benefits/icons/Comodidad.png" alt="">Comodidad y seguridad en cada compra</li>
-        </ul>
-        <a class="link-arrow" href="#solicita" data-track="cta_click" data-track-label="beneficios">Solicita tu máquina <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
-      </div>
-      <div class="benefit-media"><img src="https://autovend.com.mx/themes/custom/autovend/assets/images/ourQualities/AutoVend2A.png" alt="Máquina Autovend"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ TIPOS DE MÁQUINAS (SLIDER) ============ -->
-<section class="section machines" id="maquinas">
-  <div class="container">
-    <div class="section-head">
-      <h2 class="section-title">Tipos de máquinas <span class="neon" style="margin-left:0">expendedoras</span></h2>
-    </div>
-    <div class="slider" data-slider>
-      <div class="slide-media"><img data-slide-img src="https://autovend.com.mx/themes/custom/autovend/assets/images/ourQualities/AutoVend2A.png" alt=""></div>
-      <div class="slide-copy">
-        <span class="kicker" data-slide-kicker></span>
-        <h3 data-slide-title></h3>
-        <p data-slide-text></p>
-        <a class="btn btn-primary" href="#solicita" data-track="cta_click" data-track-label="maquinas">Solicita tu máquina</a>
-        <div class="slider-controls">
-          <button class="arrow" type="button" data-prev aria-label="Anterior"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12.5 4l-6 6 6 6"/></svg></button>
-          <div class="dots" data-dots></div>
-          <button class="arrow" type="button" data-next aria-label="Siguiente"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7.5 4l6 6-6 6"/></svg></button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section class="section faq" id="faq">
-  <div class="container">
-    <div class="section-head center">
-      <h2 class="section-title">Preguntas <span class="neon">frecuentes</span></h2>
-    </div>
-    <div class="tabs" role="tablist" aria-label="Categorías de preguntas">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="q-1">Requisitos</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="q-2">Instalación</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="q-3">Operación</button>
-    </div>
-
-    <div class="faq-list" role="tabpanel" id="q-1">
-      <details class="faq-item" open><summary>¿Qué necesita mi negocio?</summary><p>Un espacio techado, un contacto eléctrico cercano y un flujo constante de personas. Un asesor valida tu ubicación antes de instalar.</p></details>
-      <details class="faq-item"><summary>¿Cuánto espacio requiere?</summary><p>Aproximadamente 1 m de frente por 1 m de fondo, más espacio libre para abrir la puerta al resurtir.</p></details>
-      <details class="faq-item"><summary>¿Tiene costo para mi negocio?</summary><p>Respuesta corta y directa, por validar con Autovend.</p></details>
-    </div>
-    <div class="faq-list" role="tabpanel" id="q-2" hidden>
-      <details class="faq-item" open><summary>¿Cuánto tarda la instalación?</summary><p>Una vez validada tu ubicación, el Centro de Ventas agenda la instalación. Tiempo exacto por validar con Autovend.</p></details>
-      <details class="faq-item"><summary>¿Quién instala la máquina?</summary><p>Personal de Autovend se encarga del traslado, instalación y conexión.</p></details>
-      <details class="faq-item"><summary>¿Necesito hacer adecuaciones?</summary><p>En la mayoría de los casos no. El asesor te dirá si se requiere algo especial en tu espacio.</p></details>
-    </div>
-    <div class="faq-list" role="tabpanel" id="q-3" hidden>
-      <details class="faq-item" open><summary>¿Cada cuánto se resurte?</summary><p>Con la frecuencia adecuada para tu consumo, para asegurar cantidad, variedad y frescura.</p></details>
-      <details class="faq-item"><summary>¿Qué métodos de pago acepta?</summary><p>Tarjeta de crédito o débito, efectivo y códigos electrónicos.</p></details>
-      <details class="faq-item"><summary>¿Qué pasa si la máquina falla?</summary><p>Autovend se encarga del mantenimiento. Puedes reportarlo por WhatsApp o en Contáctanos.</p></details>
-    </div>
-    <p class="proto-note" style="text-align:center">Respuestas por validar con Autovend · marcadas con datos estructurados de FAQ</p>
-    <div class="more"><a class="btn btn-outline" href="https://contacto.bimbo.com.mx/" target="_blank" rel="noopener">Ver todas</a></div>
-  </div>
-</section>
-
-<!-- ============ COBERTURA ============ -->
-<section class="coverage" id="cobertura" aria-labelledby="cov-title">
-  <iframe class="map" title="Mapa de cobertura en México" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-118.6%2C13.8%2C-85.6%2C33.2&amp;layer=mapnik"></iframe>
-  <div class="map-shade"></div>
-  <div class="container">
-    <form class="coverage-card" id="coverage-form">
-      <h2 id="cov-title">¿Llegamos a tu ciudad?</h2>
-      <p>Consulta si tenemos cobertura en tu zona.</p>
-      <div class="field" style="margin-bottom:14px">
-        <label for="c-estado">Ciudad y Estado</label>
-        <select id="c-estado" data-states><option value="">Selecciona tu estado</option></select>
-      </div>
-      <button class="btn btn-primary btn-block" type="submit">Consultar cobertura</button>
-      <div class="coverage-result" role="status" aria-live="polite"></div>
-      <p class="proto-note">La lista de ciudades debe venir de Autovend</p>
-    </form>
-  </div>
-</section>
-
-<!-- ============ CTA FINAL ============ -->
-<section class="final-cta">
-  <div class="container">
-    <div class="copy">
-      <h2>¿Listo para obtener la <span class="neon">tuya</span>?</h2>
-      <p>Llena un formulario muy sencillo para que uno de nuestros representantes te contacte.</p>
-      <a class="btn btn-light" href="#solicita" data-track="cta_click" data-track-label="cta_final">Quiero la mía</a>
-    </div>
-    <img src="https://autovend.com.mx/themes/custom/autovend/assets/images/machines/AutoVend1A.png" alt="Máquina expendedora Bimbo Autovend">
-  </div>
-</section>
 
 </main>
 
