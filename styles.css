@@ -209,8 +209,15 @@ a { color: inherit; }
 
 /* ---------- Cobertura ---------- */
 .coverage { position: relative; min-height: 560px; display: grid; align-items: center; overflow: hidden; }
-.coverage .map { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(.85) contrast(1.05) brightness(1.03); }
-.coverage .map-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,18,84,.82) 0%, rgba(7,18,84,.45) 50%, rgba(7,18,84,0) 80%); pointer-events: none; }
+.coverage { background: var(--navy-700); }
+.coverage .map { position: absolute; inset: 0; background:
+  repeating-linear-gradient(32deg, transparent 0 46px, rgba(255,255,255,.07) 46px 48px),
+  repeating-linear-gradient(-58deg, transparent 0 70px, rgba(255,255,255,.07) 70px 73px),
+  repeating-linear-gradient(90deg, transparent 0 140px, rgba(255,255,255,.05) 140px 146px),
+  radial-gradient(circle at 75% 45%, var(--blue-400) 0%, var(--navy-700) 60%, var(--navy-900) 100%); }
+.coverage .pin { position: absolute; width: 26px; height: 26px; border-radius: 50% 50% 50% 0; background: var(--red); transform: rotate(-45deg); box-shadow: 0 0 0 6px rgba(227,6,19,.18), 0 6px 14px rgba(0,0,0,.35); }
+.coverage .pin::after { content: ""; position: absolute; inset: 8px; border-radius: 50%; background: #fff; }
+.coverage .map-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6,15,63,.75) 0%, rgba(6,15,63,.2) 50%, rgba(6,15,63,0) 80%); pointer-events: none; }
 .coverage .container { position: relative; pointer-events: none; }
 .coverage-card { pointer-events: auto; width: min(100%, 440px); background: var(--white); border-radius: 20px; padding: 32px; box-shadow: 0 24px 60px rgba(6,15,63,.3); }
 .coverage-card h2 { font: 900 34px/1.1 var(--font); color: var(--navy-800); margin: 0 0 8px; text-transform: uppercase; }
@@ -341,7 +348,9 @@ body.annotations .proto-toggle { background: var(--red); border-color: var(--red
   .faq-item summary { font-size: 17px; padding: 18px; }
   .faq-item p { padding: 0 18px 18px; font-size: 15px; }
   .coverage { min-height: 620px; align-items: end; padding-bottom: 24px; }
-  .coverage .map-shade { background: linear-gradient(180deg, rgba(7,18,84,0) 30%, rgba(7,18,84,.7) 100%); }
+  .coverage .map-shade { background: linear-gradient(180deg, rgba(6,15,63,0) 30%, rgba(6,15,63,.7) 100%); }
+  .coverage .pin { width: 20px; height: 20px; }
+  .coverage .pin::after { inset: 6px; }
   .coverage-card { padding: 22px; }
   .coverage-card h2 { font-size: 28px; }
   .final-cta h2 { font-size: 34px; }
